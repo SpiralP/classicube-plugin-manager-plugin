@@ -178,7 +178,7 @@ dependencies = [
 
 [[package]]
 name = "classicube-plugin-manager-plugin"
-version = "1.1.26"
+version = "1.1.27"
 dependencies = [
  "anyhow",
  "classicube-helpers",
